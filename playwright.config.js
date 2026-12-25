@@ -6,7 +6,7 @@ export default defineConfig({
   fullyParallel: true,
   use: { baseURL: 'http://localhost:8091/', locale: 'es-MX' },
   webServer: {
-    command: 'python3 -m http.server 8091',
+    command: 'python3 pruebas/servidor.py 8091',
     url: 'http://localhost:8091',
     reuseExistingServer: true,
   },
