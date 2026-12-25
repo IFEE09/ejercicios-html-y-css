@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejercicios de HTML y CSS</title>
+  <meta name="description" content="Ejercicios de HTML y CSS resueltos en comunidad.">
+  <link rel="icon" href="ejercicio-1/Farid-Espadas/img/logotipo.svg">
+  <style>
+    :root { color-scheme: light dark; --fondo: #fff; --tinta: #1d2430; --tenue: #586274; --linea: #dfe3ea; --enlace: #1f5fbf; }
+    @media (prefers-color-scheme: dark) { :root { --fondo: #12161d; --tinta: #edf1f7; --tenue: #a7b1c2; --linea: #2b3340; --enlace: #8ab8ff; } }
+    * { box-sizing: border-box; margin: 0; }
+    body { max-width: 760px; margin: auto; padding: 56px 20px; background: var(--fondo); color: var(--tinta); font: 17px/1.6 system-ui, sans-serif; }
+    h1 { font-size: 2.25rem; line-height: 1.15; letter-spacing: -.02em; }
+    h2 { margin: 48px 0 16px; font-size: 1.375rem; }
+    p { color: var(--tenue); margin-top: 12px; }
+    a { color: var(--enlace); }
+    img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); border-radius: 10px; }
+    ul { margin-top: 16px; padding: 0; list-style: none; }
+    li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--linea); }
+    li span { color: var(--tenue); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ejercicios de HTML y CSS</h1>
+    <p>Un diseño, varias soluciones: cada persona lo reproduce a su manera y comparamos el código.</p>
+
+    <h2>Ejercicio 1: encabezado y portada de un blog</h2>
+    <img src="ejercicio-1/ejercicio-1.jpg" alt="Diseño a reproducir: barra superior, menú con logotipo al centro y portada con foto" width="750" height="382">
+    <ul>
+      <li><a href="ejercicio-1/Farid-Espadas/">Farid Espadas</a> <span>Solución completa</span></li>
+      <li><a href="ejercicio-1/Jose-Aviles/">José Avilés</a> <span>Práctica de clase</span></li>
+      <li>Diego Burgos <span>En proceso</span></li>
+    </ul>
+    <p>¿Quieres participar? <a href="https://github.com/IFEE09/ejercicios-html-y-css#participar">Lee cómo enviar tu solución</a>.</p>
+  </main>
+</body>
+</html>
